@@ -1,0 +1,264 @@
+feature,source,dtype,missing_pct
+SK_ID_CURR,application,int64,0.0
+TARGET,application,float64,13.68
+NAME_CONTRACT_TYPE,application,category,0.0
+CODE_GENDER,application,category,0.0
+FLAG_OWN_CAR,application,category,0.0
+FLAG_OWN_REALTY,application,category,0.0
+CNT_CHILDREN,application,int8,0.0
+AMT_INCOME_TOTAL,application,float32,0.0
+AMT_CREDIT,application,float32,0.0
+AMT_ANNUITY,application,float32,0.01
+AMT_GOODS_PRICE,application,float32,0.08
+NAME_TYPE_SUITE,application,category,0.62
+NAME_INCOME_TYPE,application,category,0.0
+NAME_EDUCATION_TYPE,application,category,0.0
+NAME_FAMILY_STATUS,application,category,0.0
+NAME_HOUSING_TYPE,application,category,0.0
+REGION_POPULATION_RELATIVE,application,float32,0.0
+DAYS_BIRTH,application,int16,0.0
+DAYS_EMPLOYED,application,float64,18.15
+DAYS_REGISTRATION,application,float32,0.0
+DAYS_ID_PUBLISH,application,int16,0.0
+OWN_CAR_AGE,application,float32,66.03
+FLAG_MOBIL,application,int8,0.0
+FLAG_EMP_PHONE,application,int8,0.0
+FLAG_WORK_PHONE,application,int8,0.0
+FLAG_CONT_MOBILE,application,int8,0.0
+FLAG_PHONE,application,int8,0.0
+FLAG_EMAIL,application,int8,0.0
+OCCUPATION_TYPE,application,category,31.44
+CNT_FAM_MEMBERS,application,float32,0.0
+REGION_RATING_CLIENT,application,int8,0.0
+REGION_RATING_CLIENT_W_CITY,application,int8,0.0
+WEEKDAY_APPR_PROCESS_START,application,category,0.0
+HOUR_APPR_PROCESS_START,application,int8,0.0
+REG_REGION_NOT_LIVE_REGION,application,int8,0.0
+REG_REGION_NOT_WORK_REGION,application,int8,0.0
+LIVE_REGION_NOT_WORK_REGION,application,int8,0.0
+REG_CITY_NOT_LIVE_CITY,application,int8,0.0
+REG_CITY_NOT_WORK_CITY,application,int8,0.0
+LIVE_CITY_NOT_WORK_CITY,application,int8,0.0
+ORGANIZATION_TYPE,application,category,18.15
+EXT_SOURCE_1,application,float32,54.43
+EXT_SOURCE_2,application,float32,0.19
+EXT_SOURCE_3,application,float32,19.55
+APARTMENTS_AVG,application,float32,50.51
+BASEMENTAREA_AVG,application,float32,58.27
+YEARS_BEGINEXPLUATATION_AVG,application,float32,48.52
+YEARS_BUILD_AVG,application,float32,66.33
+COMMONAREA_AVG,application,float32,69.71
+ELEVATORS_AVG,application,float32,53.07
+ENTRANCES_AVG,application,float32,50.08
+FLOORSMAX_AVG,application,float32,49.5
+FLOORSMIN_AVG,application,float32,67.68
+LANDAREA_AVG,application,float32,59.18
+LIVINGAPARTMENTS_AVG,application,float32,68.2
+LIVINGAREA_AVG,application,float32,49.94
+NONLIVINGAPARTMENTS_AVG,application,float32,69.29
+NONLIVINGAREA_AVG,application,float32,54.95
+APARTMENTS_MODE,application,float32,50.51
+BASEMENTAREA_MODE,application,float32,58.27
+YEARS_BEGINEXPLUATATION_MODE,application,float32,48.52
+YEARS_BUILD_MODE,application,float32,66.33
+COMMONAREA_MODE,application,float32,69.71
+ELEVATORS_MODE,application,float32,53.07
+ENTRANCES_MODE,application,float32,50.08
+FLOORSMAX_MODE,application,float32,49.5
+FLOORSMIN_MODE,application,float32,67.68
+LANDAREA_MODE,application,float32,59.18
+LIVINGAPARTMENTS_MODE,application,float32,68.2
+LIVINGAREA_MODE,application,float32,49.94
+NONLIVINGAPARTMENTS_MODE,application,float32,69.29
+NONLIVINGAREA_MODE,application,float32,54.95
+APARTMENTS_MEDI,application,float32,50.51
+BASEMENTAREA_MEDI,application,float32,58.27
+YEARS_BEGINEXPLUATATION_MEDI,application,float32,48.52
+YEARS_BUILD_MEDI,application,float32,66.33
+COMMONAREA_MEDI,application,float32,69.71
+ELEVATORS_MEDI,application,float32,53.07
+ENTRANCES_MEDI,application,float32,50.08
+FLOORSMAX_MEDI,application,float32,49.5
+FLOORSMIN_MEDI,application,float32,67.68
+LANDAREA_MEDI,application,float32,59.18
+LIVINGAPARTMENTS_MEDI,application,float32,68.2
+LIVINGAREA_MEDI,application,float32,49.94
+NONLIVINGAPARTMENTS_MEDI,application,float32,69.29
+NONLIVINGAREA_MEDI,application,float32,54.95
+FONDKAPREMONT_MODE,application,category,68.24
+HOUSETYPE_MODE,application,category,49.94
+TOTALAREA_MODE,application,float32,48.01
+WALLSMATERIAL_MODE,application,category,50.59
+EMERGENCYSTATE_MODE,application,category,47.15
+OBS_30_CNT_SOCIAL_CIRCLE,application,float32,0.29
+DEF_30_CNT_SOCIAL_CIRCLE,application,float32,0.29
+OBS_60_CNT_SOCIAL_CIRCLE,application,float32,0.29
+DEF_60_CNT_SOCIAL_CIRCLE,application,float32,0.29
+DAYS_LAST_PHONE_CHANGE,application,float32,0.0
+AMT_REQ_CREDIT_BUREAU_HOUR,application,float32,13.35
+AMT_REQ_CREDIT_BUREAU_DAY,application,float32,13.35
+AMT_REQ_CREDIT_BUREAU_WEEK,application,float32,13.35
+AMT_REQ_CREDIT_BUREAU_MON,application,float32,13.35
+AMT_REQ_CREDIT_BUREAU_QRT,application,float32,13.35
+AMT_REQ_CREDIT_BUREAU_YEAR,application,float32,13.35
+DAYS_EMPLOYED_ANOM,application,int8,0.0
+AGE_YEARS,application,float64,0.0
+EMPLOYMENT_YEARS,application,float64,18.15
+EMPLOYMENT_AGE_RATIO,application,float64,18.15
+CREDIT_INCOME_RATIO,application,float64,0.0
+ANNUITY_INCOME_RATIO,application,float64,0.01
+GOODS_CREDIT_RATIO,application,float64,0.08
+CREDIT_TERM_MONTHS,application,float64,0.01
+CREDIT_GOODS_DIFF,application,float32,0.08
+INCOME_PER_PERSON,application,float64,0.0
+CHILDREN_RATIO,application,float64,0.0
+REGISTRATION_YEARS,application,float32,0.0
+ID_PUBLISH_YEARS,application,float64,0.0
+PHONE_CHANGE_YEARS,application,float32,0.0
+EXT_SOURCE_MEAN,application,float64,0.05
+EXT_SOURCE_MIN,application,float64,0.05
+EXT_SOURCE_MAX,application,float64,0.05
+EXT_SOURCE_STD,application,float64,11.49
+EXT_SOURCE_PROD,application,float64,62.62
+EXT_SOURCE_NAN_COUNT,application,int64,0.0
+DOCUMENT_COUNT,application,int64,0.0
+BUREAU_ENQUIRIES_TOTAL,bureau + bureau_balance,float32,13.35
+CONTACT_FLAGS_COUNT,application,int64,0.0
+REGION_MISMATCH_COUNT,application,int64,0.0
+BUREAU_N_ACCOUNTS,bureau + bureau_balance,float32,14.16
+BUREAU_N_ACTIVE,bureau + bureau_balance,float32,14.16
+BUREAU_ACTIVE_SHARE,bureau + bureau_balance,float32,14.16
+BUREAU_N_CLOSED,bureau + bureau_balance,float32,14.16
+BUREAU_IS_BAD_DEBT_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_IS_CREDIT_CARD_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_IS_MICROLOAN_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_IS_MORTGAGE_CAR_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_N_DELINQUENT,bureau + bureau_balance,float32,14.16
+BUREAU_DELINQUENT_SHARE,bureau + bureau_balance,float32,14.16
+BUREAU_N_OPENED_LAST_12M,bureau + bureau_balance,float32,14.16
+BUREAU_DAYS_CREDIT_MIN,bureau + bureau_balance,float32,14.16
+BUREAU_DAYS_CREDIT_MAX,bureau + bureau_balance,float32,14.16
+BUREAU_DAYS_CREDIT_MEAN,bureau + bureau_balance,float32,14.16
+BUREAU_DAYS_CREDIT_ENDDATE_MAX,bureau + bureau_balance,float32,14.89
+BUREAU_DAYS_CREDIT_ENDDATE_MEAN,bureau + bureau_balance,float32,14.89
+BUREAU_DAYS_CREDIT_UPDATE_MEAN,bureau + bureau_balance,float32,14.16
+BUREAU_CREDIT_DAY_OVERDUE_MAX,bureau + bureau_balance,float32,14.16
+BUREAU_CREDIT_DAY_OVERDUE_MEAN,bureau + bureau_balance,float32,14.16
+BUREAU_AMT_CREDIT_MAX_OVERDUE_MAX,bureau + bureau_balance,float32,40.22
+BUREAU_AMT_CREDIT_MAX_OVERDUE_MEAN,bureau + bureau_balance,float32,40.22
+BUREAU_CNT_CREDIT_PROLONG_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_AMT_CREDIT_SUM_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_AMT_CREDIT_SUM_MEAN,bureau + bureau_balance,float32,14.16
+BUREAU_AMT_CREDIT_SUM_MAX,bureau + bureau_balance,float32,14.16
+BUREAU_AMT_CREDIT_SUM_DEBT_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_AMT_CREDIT_SUM_DEBT_MEAN,bureau + bureau_balance,float32,16.51
+BUREAU_AMT_CREDIT_SUM_OVERDUE_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_AMT_CREDIT_SUM_OVERDUE_MAX,bureau + bureau_balance,float32,14.16
+BUREAU_AMT_CREDIT_SUM_LIMIT_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_ACTIVE_AMT_CREDIT_SUM_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_ACTIVE_AMT_CREDIT_SUM_DEBT_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_ACTIVE_AMT_ANNUITY_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_DEBT_CREDIT_RATIO_MEAN,bureau + bureau_balance,float32,16.92
+BUREAU_DEBT_CREDIT_RATIO_MAX,bureau + bureau_balance,float32,16.92
+BUREAU_ACTIVE_DEBT_CREDIT_RATIO_MEAN,bureau + bureau_balance,float32,33.84
+BUREAU_WORST_STATUS_EVER,bureau + bureau_balance,float32,63.29
+BUREAU_BB_WORST_STATUS_MEAN,bureau + bureau_balance,float32,63.29
+BUREAU_BB_DPD_MONTHS_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_BB_DPD_MONTHS_RECENT12_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_BB_DPD_SHARE_MEAN,bureau + bureau_balance,float32,62.23
+BUREAU_BB_DPD_SHARE_MAX,bureau + bureau_balance,float32,62.23
+BUREAU_BB_MONTHS_MEAN,bureau + bureau_balance,float32,62.23
+BUREAU_BB_MONTHS_SUM,bureau + bureau_balance,float32,14.16
+BUREAU_BB_UNKNOWN_SHARE_MEAN,bureau + bureau_balance,float32,62.23
+BUREAU_ACTIVE_UTILISATION,bureau + bureau_balance,float64,30.33
+PREV_N_APPLICATIONS,previous_application,float32,4.88
+PREV_N_APPROVED,previous_application,float32,4.88
+PREV_APPROVAL_RATIO,previous_application,float32,4.88
+PREV_N_REFUSED,previous_application,float32,4.88
+PREV_REFUSAL_RATIO,previous_application,float32,4.88
+PREV_N_CANCELED,previous_application,float32,4.88
+PREV_N_LAST_YEAR,previous_application,float32,4.88
+PREV_N_REFUSED_LAST_YEAR,previous_application,float32,4.88
+PREV_IS_HIGH_YIELD_MEAN,previous_application,float32,4.88
+PREV_N_STILL_ACTIVE,previous_application,float32,4.88
+PREV_AMT_APPLICATION_MEAN,previous_application,float32,4.88
+PREV_AMT_APPLICATION_MAX,previous_application,float32,4.88
+PREV_AMT_CREDIT_MEAN,previous_application,float32,4.88
+PREV_AMT_CREDIT_SUM,previous_application,float32,4.88
+PREV_APPROVED_AMT_CREDIT_MEAN,previous_application,float32,5.21
+PREV_APPROVED_AMT_CREDIT_MAX,previous_application,float32,5.21
+PREV_REFUSED_AMT_APPLICATION_MEAN,previous_application,float32,66.8
+PREV_AMT_ANNUITY_MEAN,previous_application,float32,5.02
+PREV_APP_CREDIT_DIFF_MEAN,previous_application,float32,4.88
+PREV_APP_CREDIT_DIFF_MAX,previous_application,float32,4.88
+PREV_APP_CREDIT_RATIO_MEAN,previous_application,float32,5.19
+PREV_APP_CREDIT_RATIO_MIN,previous_application,float32,5.19
+PREV_AMT_DOWN_PAYMENT_MEAN,previous_application,float32,10.53
+PREV_RATE_DOWN_PAYMENT_MEAN,previous_application,float32,10.53
+PREV_CNT_PAYMENT_MEAN,previous_application,float32,5.02
+PREV_CNT_PAYMENT_MAX,previous_application,float32,5.02
+PREV_DAYS_SINCE_LAST_DECISION,previous_application,float32,4.88
+PREV_DAYS_DECISION_MIN,previous_application,float32,4.88
+PREV_DAYS_DECISION_MEAN,previous_application,float32,4.88
+PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,previous_application,float32,6.13
+INST_N_LOANS,installments_payments,float32,4.68
+INST_N_INSTALMENTS,installments_payments,float32,4.68
+INST_N_LATE,installments_payments,float32,4.68
+INST_LATE_SHARE,installments_payments,float32,4.68
+INST_N_LATE_30,installments_payments,float32,4.68
+INST_DPD_MEAN,installments_payments,float32,4.68
+INST_DPD_MAX,installments_payments,float32,4.68
+INST_DPD_STD,installments_payments,float32,4.96
+INST_DBD_MEAN,installments_payments,float32,4.68
+INST_PAYMENT_RATIO_MEAN,installments_payments,float32,4.68
+INST_PAYMENT_RATIO_MIN,installments_payments,float32,4.68
+INST_N_UNDERPAID,installments_payments,float32,4.68
+INST_UNDERPAID_SHARE,installments_payments,float32,4.68
+INST_UNDERPAID_AMT_SUM,installments_payments,float32,4.68
+INST_AMT_PAYMENT_SUM,installments_payments,float32,4.68
+INST_AMT_INSTALMENT_MEAN,installments_payments,float32,4.68
+INST_RECENT12M_LATE_SHARE,installments_payments,float32,29.05
+INST_RECENT12M_DPD_MEAN,installments_payments,float32,29.06
+INST_RECENT12M_DPD_MAX,installments_payments,float32,29.06
+INST_RECENT12M_PAYMENT_RATIO_MEAN,installments_payments,float32,29.05
+INST_DAYS_INSTALMENT_MAX,installments_payments,float32,4.68
+CC_N_CARDS,credit_card_balance,float32,70.93
+CC_N_MONTHS,credit_card_balance,float32,70.93
+CC_AMT_BALANCE_MEAN,credit_card_balance,float32,70.93
+CC_AMT_BALANCE_MAX,credit_card_balance,float32,70.93
+CC_AMT_CREDIT_LIMIT_ACTUAL_MEAN,credit_card_balance,float32,70.93
+CC_AMT_CREDIT_LIMIT_ACTUAL_MAX,credit_card_balance,float32,70.93
+CC_UTILISATION_MEAN,credit_card_balance,float32,71.24
+CC_UTILISATION_MAX,credit_card_balance,float32,71.24
+CC_PAYMENT_MIN_RATIO_MEAN,credit_card_balance,float32,80.38
+CC_IS_BELOW_MIN_PAYMENT_SUM,credit_card_balance,float32,70.93
+CC_IS_BELOW_MIN_PAYMENT_MEAN,credit_card_balance,float32,70.93
+CC_AMT_DRAWINGS_CURRENT_MEAN,credit_card_balance,float32,70.93
+CC_AMT_DRAWINGS_CURRENT_MAX,credit_card_balance,float32,70.93
+CC_AMT_DRAWINGS_ATM_CURRENT_MEAN,credit_card_balance,float32,79.74
+CC_CNT_DRAWINGS_CURRENT_MEAN,credit_card_balance,float32,70.93
+CC_AMT_PAYMENT_TOTAL_CURRENT_MEAN,credit_card_balance,float32,70.93
+CC_SK_DPD_DEF_MAX,credit_card_balance,float32,70.93
+CC_N_DPD_MONTHS,credit_card_balance,float32,70.93
+CC_RECENT_BALANCE_MEAN,credit_card_balance,float32,70.93
+CC_RECENT_UTILISATION_MEAN,credit_card_balance,float32,77.22
+CC_BALANCE_TREND,credit_card_balance,float64,80.29
+POS_N_CONTRACTS,POS_CASH_balance,float32,5.33
+POS_N_MONTHS,POS_CASH_balance,float32,5.33
+POS_MONTHS_BALANCE_MIN,POS_CASH_balance,float32,5.33
+POS_CNT_INSTALMENT_MEAN,POS_CASH_balance,float32,5.34
+POS_SK_DPD_MAX,POS_CASH_balance,float32,5.33
+POS_SK_DPD_MEAN,POS_CASH_balance,float32,5.33
+POS_SK_DPD_DEF_MAX,POS_CASH_balance,float32,5.33
+POS_N_LATE_MONTHS,POS_CASH_balance,float32,5.33
+POS_LATE_SHARE,POS_CASH_balance,float32,5.33
+POS_N_LATE_MONTHS_RECENT12,POS_CASH_balance,float32,5.33
+POS_N_ACTIVE,POS_CASH_balance,float32,5.33
+POS_N_COMPLETED,POS_CASH_balance,float32,5.33
+POS_REMAINING_INSTALMENTS_SUM,POS_CASH_balance,float32,5.33
+POS_REMAINING_INSTALMENTS_MEAN,POS_CASH_balance,float32,5.34
+POS_COMPLETED_SHARE,POS_CASH_balance,float64,5.33
+BUREAU_DEBT_INCOME_RATIO,cross-table,float64,14.16
+TOTAL_ANNUITY_INCOME_RATIO,cross-table,float64,0.01
+HAS_BUREAU_HISTORY,cross-table,int8,0.0
+HAS_PREV_APPLICATION,cross-table,int8,0.0

@@ -1,0 +1,32 @@
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                      y   No. Observations:               215257
+Model:                          Logit   Df Residuals:                   215238
+Method:                           MLE   Df Model:                           18
+Date:                Tue, 08 Dec 2026   Pseudo R-squ.:                  0.1199
+Time:                        12:18:39   Log-Likelihood:                -53148.
+converged:                       True   LL-Null:                       -60388.
+Covariance Type:            nonrobust   LLR p-value:                     0.000
+============================================================================================================
+                                               coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------------------------------
+const                                       -2.4373      0.009   -275.324      0.000      -2.455      -2.420
+EXT_SOURCE_MEAN_WOE                         -0.6895      0.014    -50.820      0.000      -0.716      -0.663
+EXT_SOURCE_3_WOE                            -0.2130      0.018    -11.515      0.000      -0.249      -0.177
+BUREAU_DEBT_CREDIT_RATIO_MAX_WOE            -0.3640      0.027    -13.299      0.000      -0.418      -0.310
+EMPLOYMENT_YEARS_WOE                        -0.5275      0.027    -19.534      0.000      -0.580      -0.475
+BUREAU_ACTIVE_DEBT_CREDIT_RATIO_MEAN_WOE    -0.2761      0.033     -8.452      0.000      -0.340      -0.212
+INST_RECENT12M_DPD_MAX_WOE                  -0.4724      0.033    -14.170      0.000      -0.538      -0.407
+OCCUPATION_TYPE_WOE                         -0.4073      0.033    -12.318      0.000      -0.472      -0.343
+PREV_REFUSAL_RATIO_WOE                      -0.3957      0.032    -12.385      0.000      -0.458      -0.333
+CC_RECENT_UTILISATION_MEAN_WOE              -0.5105      0.031    -16.257      0.000      -0.572      -0.449
+INST_LATE_SHARE_WOE                         -0.3842      0.038    -10.100      0.000      -0.459      -0.310
+PREV_APP_CREDIT_DIFF_MAX_WOE                -0.4087      0.038    -10.622      0.000      -0.484      -0.333
+REGION_RATING_CLIENT_W_CITY_WOE             -0.4117      0.038    -10.785      0.000      -0.487      -0.337
+NAME_EDUCATION_TYPE_WOE                     -0.5153      0.042    -12.266      0.000      -0.598      -0.433
+CREDIT_TERM_MONTHS_WOE                      -0.4062      0.045     -8.975      0.000      -0.495      -0.318
+CREDIT_GOODS_DIFF_WOE                       -1.0487      0.048    -22.063      0.000      -1.142      -0.956
+INST_AMT_PAYMENT_SUM_WOE                    -0.7302      0.051    -14.346      0.000      -0.830      -0.630
+OWN_CAR_AGE_WOE                             -0.5445      0.059     -9.240      0.000      -0.660      -0.429
+PREV_CNT_PAYMENT_MAX_WOE                    -0.5994      0.065     -9.243      0.000      -0.727      -0.472
+============================================================================================================

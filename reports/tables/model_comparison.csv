@@ -1,0 +1,16 @@
+Criterion,Logistic WoE scorecard,XGBoost challenger
+Validation ROC-AUC,0.7575,0.7938
+Validation Gini,0.5149,0.5876
+Validation KS,0.3894,0.4501
+Brier score,0.0680,0.0654
+Log loss,0.2467,0.2346
+Mean PD vs observed,8.07% vs 8.07%,8.10% vs 8.07%
+"CV AUC (5-fold, train)",0.7554 ± 0.0060,0.7909 ± 0.0062
+Number of input variables,18,244 used of 257
+Score/PD PSI train→test,0.0048,0.0152
+Statistical inference,"Coefficients, SEs, p-values, CIs, odds ratios",None (non-parametric ensemble)
+Interpretability,Points table; each attribute's contribution is fixed and monotonic,"SHAP per decision; interactions, non-monotonic"
+Reason codes / adverse action,Directly from points lost per characteristic,"From SHAP – approximate, unstable for correlated inputs"
+Operational complexity,Lookup table; can run in SQL/Excel/core banking,"1988 trees; model server, versioned binary"
+Monitoring,Characteristic-level PSI on the points bins,PSI on many inputs + SHAP drift
+Regulatory / model-risk fit,"Standard, well understood by validators and supervisors","Needs enhanced validation, explainability and bias testing"

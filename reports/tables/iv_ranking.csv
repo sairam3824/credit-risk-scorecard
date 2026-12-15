@@ -1,0 +1,258 @@
+feature,type,iv,strength,n_bins,monotonic_woe,trend,missing_own_bin
+EXT_SOURCE_MEAN,numeric,0.6055950923117418,Suspicious (check leakage),8,True,bad rate ↓ with value,False
+EXT_SOURCE_MIN,numeric,0.4622765806180625,Strong,8,True,bad rate ↓ with value,False
+EXT_SOURCE_MAX,numeric,0.4504224470660062,Strong,8,True,bad rate ↓ with value,False
+EXT_SOURCE_3,numeric,0.32847067824094744,Strong,9,True,bad rate ↓ with value,True
+EXT_SOURCE_2,numeric,0.3077163800826632,Strong,8,True,bad rate ↓ with value,False
+EXT_SOURCE_PROD,numeric,0.24958432717014975,Medium,6,True,bad rate ↓ with value,True
+EXT_SOURCE_1,numeric,0.1473636564175999,Medium,6,True,bad rate ↓ with value,True
+BUREAU_DEBT_CREDIT_RATIO_MAX,numeric,0.1421628264942365,Medium,6,True,bad rate ↑ with value,True
+BUREAU_DEBT_CREDIT_RATIO_MEAN,numeric,0.13671506878152406,Medium,7,True,bad rate ↑ with value,True
+BUREAU_DAYS_CREDIT_MEAN,numeric,0.12095457835560236,Medium,9,True,bad rate ↑ with value,True
+DAYS_EMPLOYED,numeric,0.11397623441479639,Medium,9,True,bad rate ↑ with value,True
+EMPLOYMENT_YEARS,numeric,0.11396381755452145,Medium,9,True,bad rate ↓ with value,True
+BUREAU_ACTIVE_DEBT_CREDIT_RATIO_MEAN,numeric,0.09251070544905693,Weak,7,True,bad rate ↑ with value,True
+EMPLOYMENT_AGE_RATIO,numeric,0.09138880210004133,Weak,9,True,bad rate ↓ with value,True
+BUREAU_N_OPENED_LAST_12M,numeric,0.09121135193934159,Weak,5,True,bad rate ↑ with value,True
+BUREAU_DAYS_CREDIT_UPDATE_MEAN,numeric,0.08984179347109884,Weak,9,True,bad rate ↑ with value,True
+AGE_YEARS,numeric,0.08779523243381904,Weak,8,True,bad rate ↓ with value,False
+BUREAU_ACTIVE_SHARE,numeric,0.0876932813134831,Weak,7,True,bad rate ↑ with value,True
+DAYS_BIRTH,numeric,0.08602777938092618,Weak,8,True,bad rate ↑ with value,False
+BUREAU_DAYS_CREDIT_MAX,numeric,0.08455346243916483,Weak,6,True,bad rate ↑ with value,True
+INST_RECENT12M_DPD_MAX,numeric,0.07536074848620285,Weak,4,True,bad rate ↑ with value,True
+BUREAU_DAYS_CREDIT_MIN,numeric,0.07375638547750249,Weak,8,True,bad rate ↑ with value,True
+BUREAU_DAYS_CREDIT_ENDDATE_MEAN,numeric,0.07343428247005265,Weak,7,True,bad rate ↑ with value,True
+OCCUPATION_TYPE,categorical,0.07271979185877056,Weak,6,,,False
+GOODS_CREDIT_RATIO,numeric,0.07066751216041418,Weak,6,True,bad rate ↓ with value,False
+PREV_APP_CREDIT_RATIO_MEAN,numeric,0.07035537435298847,Weak,8,True,bad rate ↑ with value,True
+PREV_REFUSAL_RATIO,numeric,0.06931428956386189,Weak,6,True,bad rate ↑ with value,True
+INST_RECENT12M_DPD_MEAN,numeric,0.06841705884545336,Weak,4,True,bad rate ↑ with value,True
+CC_RECENT_UTILISATION_MEAN,numeric,0.06396526105229919,Weak,3,True,bad rate ↑ with value,True
+INST_RECENT12M_LATE_SHARE,numeric,0.06176709804131094,Weak,4,True,bad rate ↑ with value,True
+INST_LATE_SHARE,numeric,0.061629657811387205,Weak,6,True,bad rate ↑ with value,True
+PREV_APPROVAL_RATIO,numeric,0.06094097064609862,Weak,5,True,bad rate ↓ with value,True
+CC_UTILISATION_MEAN,numeric,0.05838748629199323,Weak,4,True,bad rate ↑ with value,True
+BUREAU_N_ACTIVE,numeric,0.0580430691098652,Weak,7,True,bad rate ↑ with value,True
+ORGANIZATION_TYPE,categorical,0.05681629399483988,Weak,6,,,False
+PREV_N_REFUSED,numeric,0.056287582019353334,Weak,5,True,bad rate ↑ with value,True
+NAME_INCOME_TYPE,categorical,0.05462493704223817,Weak,4,,,False
+CC_CNT_DRAWINGS_CURRENT_MEAN,numeric,0.05398902890266281,Weak,3,True,bad rate ↑ with value,True
+CC_RECENT_BALANCE_MEAN,numeric,0.053515526290312504,Weak,3,True,bad rate ↑ with value,True
+BUREAU_ACTIVE_UTILISATION,numeric,0.05332410286899038,Weak,8,True,bad rate ↑ with value,True
+BUREAU_AMT_CREDIT_SUM_DEBT_MEAN,numeric,0.05309574373510513,Weak,6,True,bad rate ↑ with value,True
+PREV_APP_CREDIT_DIFF_MAX,numeric,0.05280867671843559,Weak,7,True,bad rate ↓ with value,True
+REGION_RATING_CLIENT_W_CITY,numeric,0.051989232760423346,Weak,3,True,bad rate ↑ with value,False
+INST_DPD_MEAN,numeric,0.0513715804390694,Weak,6,True,bad rate ↑ with value,True
+BUREAU_AMT_CREDIT_SUM_DEBT_SUM,numeric,0.0493670391710833,Weak,7,True,bad rate ↑ with value,True
+PREV_N_REFUSED_LAST_YEAR,numeric,0.04886497724735816,Weak,4,True,bad rate ↑ with value,True
+AMT_GOODS_PRICE,numeric,0.04882393025699674,Weak,4,True,bad rate ↓ with value,False
+REGION_RATING_CLIENT,numeric,0.048234616365475436,Weak,3,True,bad rate ↑ with value,False
+NAME_EDUCATION_TYPE,categorical,0.048153130390184214,Weak,2,,,False
+CC_AMT_DRAWINGS_CURRENT_MEAN,numeric,0.047748552663427576,Weak,4,True,bad rate ↑ with value,True
+BUREAU_DEBT_INCOME_RATIO,numeric,0.04669050495331266,Weak,7,True,bad rate ↑ with value,True
+CC_UTILISATION_MAX,numeric,0.04648213009917929,Weak,4,True,bad rate ↑ with value,True
+INST_DPD_STD,numeric,0.04492954160283817,Weak,6,True,bad rate ↑ with value,True
+DAYS_LAST_PHONE_CHANGE,numeric,0.04457136202087551,Weak,8,True,bad rate ↑ with value,False
+PHONE_CHANGE_YEARS,numeric,0.04445920620575941,Weak,8,True,bad rate ↓ with value,False
+BUREAU_DAYS_CREDIT_ENDDATE_MAX,numeric,0.04422043566654742,Weak,7,True,bad rate ↑ with value,True
+PREV_DAYS_DECISION_MEAN,numeric,0.04407715159178434,Weak,7,True,bad rate ↑ with value,True
+PREV_REFUSED_AMT_APPLICATION_MEAN,numeric,0.04362178492419611,Weak,2,True,bad rate ↓ with value,True
+BUREAU_ACTIVE_AMT_CREDIT_SUM_DEBT_SUM,numeric,0.04309783077209191,Weak,7,True,bad rate ↑ with value,True
+CC_BALANCE_TREND,numeric,0.04187004601587441,Weak,3,True,bad rate ↑ with value,True
+BUREAU_N_CLOSED,numeric,0.04109774744865552,Weak,6,True,bad rate ↓ with value,True
+BUREAU_DELINQUENT_SHARE,numeric,0.04099137864003967,Weak,5,True,bad rate ↑ with value,True
+CREDIT_TERM_MONTHS,numeric,0.04043477578346185,Weak,4,True,bad rate ↓ with value,False
+PREV_DAYS_DECISION_MIN,numeric,0.04024828239565245,Weak,8,True,bad rate ↑ with value,True
+POS_MONTHS_BALANCE_MIN,numeric,0.04004910091590147,Weak,8,True,bad rate ↑ with value,True
+CC_AMT_BALANCE_MEAN,numeric,0.0399826432420797,Weak,3,True,bad rate ↑ with value,True
+BUREAU_N_DELINQUENT,numeric,0.039717661573974605,Weak,5,True,bad rate ↑ with value,True
+PREV_APP_CREDIT_RATIO_MIN,numeric,0.039644266243497164,Weak,5,True,bad rate ↑ with value,True
+INST_DPD_MAX,numeric,0.03818824090836181,Weak,6,True,bad rate ↑ with value,True
+DAYS_ID_PUBLISH,numeric,0.03739810261491886,Weak,8,True,bad rate ↑ with value,False
+ID_PUBLISH_YEARS,numeric,0.03724669349197228,Weak,8,True,bad rate ↓ with value,False
+INST_N_LATE,numeric,0.036816479628903165,Weak,6,True,bad rate ↑ with value,True
+INST_DBD_MEAN,numeric,0.0368122420080089,Weak,7,True,bad rate ↓ with value,True
+FLOORSMAX_AVG,numeric,0.035872125644761936,Weak,5,True,bad rate ↓ with value,True
+FLOORSMAX_MEDI,numeric,0.035662631613866395,Weak,5,True,bad rate ↓ with value,True
+FLOORSMAX_MODE,numeric,0.03525090910424639,Weak,5,True,bad rate ↓ with value,True
+EXT_SOURCE_STD,numeric,0.03466397122161963,Weak,6,True,bad rate ↑ with value,True
+TOTALAREA_MODE,numeric,0.03391376858697965,Weak,7,True,bad rate ↓ with value,True
+PREV_AMT_DOWN_PAYMENT_MEAN,numeric,0.03362326875356205,Weak,7,True,bad rate ↓ with value,True
+AMT_CREDIT,numeric,0.03342402928633342,Weak,4,True,bad rate ↓ with value,False
+CREDIT_GOODS_DIFF,numeric,0.03283257582229495,Weak,4,True,bad rate ↑ with value,False
+DAYS_EMPLOYED_ANOM,numeric,0.03272360881618238,Weak,2,True,bad rate ↓ with value,False
+FLAG_EMP_PHONE,numeric,0.032701904006181434,Weak,2,True,bad rate ↑ with value,False
+REG_CITY_NOT_WORK_CITY,numeric,0.032574940133415775,Weak,2,True,bad rate ↑ with value,False
+CC_AMT_DRAWINGS_ATM_CURRENT_MEAN,numeric,0.0324279290174089,Weak,3,True,bad rate ↑ with value,True
+LIVINGAREA_AVG,numeric,0.03190609656829979,Weak,6,True,bad rate ↓ with value,True
+BUREAU_BB_MONTHS_MEAN,numeric,0.031904955813546625,Weak,4,True,bad rate ↓ with value,True
+LIVINGAREA_MEDI,numeric,0.0317558586310401,Weak,6,True,bad rate ↓ with value,True
+INST_AMT_PAYMENT_SUM,numeric,0.031074806373691807,Weak,6,True,bad rate ↓ with value,True
+CC_AMT_BALANCE_MAX,numeric,0.031030216441289712,Weak,5,True,bad rate ↑ with value,True
+APARTMENTS_AVG,numeric,0.030877852451646357,Weak,7,True,bad rate ↓ with value,True
+APARTMENTS_MEDI,numeric,0.030868753627328334,Weak,6,True,bad rate ↓ with value,True
+LIVINGAREA_MODE,numeric,0.030503697648083514,Weak,6,True,bad rate ↓ with value,True
+ELEVATORS_AVG,numeric,0.030458291724979887,Weak,5,True,bad rate ↓ with value,True
+APARTMENTS_MODE,numeric,0.029939239220440554,Weak,6,True,bad rate ↓ with value,True
+ELEVATORS_MEDI,numeric,0.029732524028522105,Weak,4,True,bad rate ↓ with value,True
+REGION_MISMATCH_COUNT,numeric,0.02940025357829664,Weak,2,True,bad rate ↑ with value,False
+REGION_POPULATION_RELATIVE,numeric,0.029377937795020334,Weak,5,True,bad rate ↓ with value,False
+ELEVATORS_MODE,numeric,0.029324941197472133,Weak,5,True,bad rate ↓ with value,True
+PREV_APPROVED_AMT_CREDIT_MAX,numeric,0.028919297468436547,Weak,5,True,bad rate ↓ with value,True
+PREV_APP_CREDIT_DIFF_MEAN,numeric,0.028834852940864575,Weak,5,True,bad rate ↓ with value,True
+POS_N_CONTRACTS,numeric,0.028721611815479966,Weak,6,True,bad rate ↓ with value,True
+REGISTRATION_YEARS,numeric,0.028460849927312945,Weak,8,True,bad rate ↓ with value,False
+DAYS_REGISTRATION,numeric,0.028458241921645477,Weak,8,True,bad rate ↑ with value,False
+CC_AMT_DRAWINGS_CURRENT_MAX,numeric,0.028330658762435304,Weak,3,True,bad rate ↑ with value,True
+BUREAU_ACTIVE_AMT_CREDIT_SUM_SUM,numeric,0.027496326202089184,Weak,6,True,bad rate ↑ with value,True
+YEARS_BEGINEXPLUATATION_MODE,numeric,0.02732206993901406,Weak,8,True,bad rate ↓ with value,True
+BUREAU_BB_DPD_MONTHS_RECENT12_SUM,numeric,0.026923714062361062,Weak,3,True,bad rate ↑ with value,True
+YEARS_BEGINEXPLUATATION_MEDI,numeric,0.026912696895422427,Weak,7,True,bad rate ↓ with value,True
+YEARS_BEGINEXPLUATATION_AVG,numeric,0.026855613232117163,Weak,7,True,bad rate ↓ with value,True
+PREV_IS_HIGH_YIELD_MEAN,numeric,0.02618347339614526,Weak,7,True,bad rate ↑ with value,True
+BUREAU_IS_CREDIT_CARD_SUM,numeric,0.026046255833999422,Weak,6,True,bad rate ↑ with value,True
+POS_N_MONTHS,numeric,0.02564875729973759,Weak,7,True,bad rate ↓ with value,True
+ENTRANCES_AVG,numeric,0.02541629592875576,Weak,5,True,bad rate ↓ with value,True
+ENTRANCES_MEDI,numeric,0.025406479020564803,Weak,5,True,bad rate ↓ with value,True
+WALLSMATERIAL_MODE,categorical,0.025298341347917752,Weak,3,,,False
+BUREAU_IS_MORTGAGE_CAR_SUM,numeric,0.025151067648111203,Weak,3,True,bad rate ↓ with value,True
+CC_AMT_PAYMENT_TOTAL_CURRENT_MEAN,numeric,0.025134472056937335,Weak,4,True,bad rate ↑ with value,True
+ENTRANCES_MODE,numeric,0.024660386383160003,Weak,5,True,bad rate ↓ with value,True
+BUREAU_AMT_CREDIT_SUM_MEAN,numeric,0.02416606029631451,Weak,4,True,bad rate ↓ with value,True
+BUREAU_AMT_CREDIT_MAX_OVERDUE_MEAN,numeric,0.023519443884000398,Weak,4,True,bad rate ↑ with value,True
+INST_AMT_INSTALMENT_MEAN,numeric,0.02344933713416751,Weak,7,True,bad rate ↓ with value,True
+REG_CITY_NOT_LIVE_CITY,numeric,0.02336013683517137,Weak,2,True,bad rate ↑ with value,False
+EMERGENCYSTATE_MODE,categorical,0.022566059390017434,Weak,2,,,False
+BUREAU_AMT_CREDIT_MAX_OVERDUE_MAX,numeric,0.022485299442161554,Weak,3,True,bad rate ↑ with value,True
+BUREAU_BB_DPD_MONTHS_SUM,numeric,0.02223087806433173,Weak,3,True,bad rate ↑ with value,True
+OWN_CAR_AGE,numeric,0.022196497325543862,Weak,5,True,bad rate ↑ with value,True
+POS_SK_DPD_DEF_MAX,numeric,0.021212324130988388,Weak,3,True,bad rate ↑ with value,True
+PREV_CNT_PAYMENT_MAX,numeric,0.02108569352567211,Weak,4,True,bad rate ↑ with value,True
+POS_N_COMPLETED,numeric,0.02090466458218417,Weak,6,True,bad rate ↓ with value,True
+HOUSETYPE_MODE,categorical,0.020894928055810648,Weak,2,,,False
+BUREAU_AMT_CREDIT_SUM_MAX,numeric,0.020873357953232134,Weak,4,True,bad rate ↓ with value,True
+NONLIVINGAREA_AVG,numeric,0.02084500253488545,Weak,4,True,bad rate ↓ with value,True
+NONLIVINGAREA_MEDI,numeric,0.02081687365585546,Weak,4,True,bad rate ↓ with value,True
+PREV_N_LAST_YEAR,numeric,0.0207680676359129,Weak,6,True,bad rate ↑ with value,True
+PREV_AMT_ANNUITY_MEAN,numeric,0.020711364020185516,Weak,6,True,bad rate ↓ with value,True
+NONLIVINGAREA_MODE,numeric,0.020678349901125492,Weak,4,True,bad rate ↓ with value,True
+BASEMENTAREA_AVG,numeric,0.020415021518084144,Weak,6,True,bad rate ↓ with value,True
+BASEMENTAREA_MEDI,numeric,0.020328651548969488,Weak,5,True,bad rate ↓ with value,True
+INST_N_LOANS,numeric,0.02032194225118917,Weak,7,True,bad rate ↓ with value,True
+BUREAU_ACTIVE_AMT_ANNUITY_SUM,numeric,0.020030710580292467,Weak,3,True,bad rate ↑ with value,True
+PREV_APPROVED_AMT_CREDIT_MEAN,numeric,0.019758454744278738,Not useful,5,True,bad rate ↓ with value,True
+POS_N_LATE_MONTHS,numeric,0.019178203981425872,Not useful,4,True,bad rate ↑ with value,True
+BUREAU_AMT_CREDIT_SUM_SUM,numeric,0.019114879526635493,Not useful,5,True,bad rate ↓ with value,True
+AMT_REQ_CREDIT_BUREAU_YEAR,numeric,0.01899480599548402,Not useful,5,True,bad rate ↑ with value,True
+PREV_N_APPROVED,numeric,0.018668431066152756,Not useful,7,True,bad rate ↓ with value,True
+BASEMENTAREA_MODE,numeric,0.018510747434149183,Not useful,4,True,bad rate ↓ with value,True
+PREV_CNT_PAYMENT_MEAN,numeric,0.01834157128204089,Not useful,6,True,bad rate ↑ with value,True
+BUREAU_AMT_CREDIT_SUM_LIMIT_SUM,numeric,0.017969006066384064,Not useful,3,True,bad rate ↑ with value,True
+PREV_RATE_DOWN_PAYMENT_MEAN,numeric,0.017819001265578522,Not useful,6,True,bad rate ↓ with value,True
+INST_PAYMENT_RATIO_MIN,numeric,0.017361038672980354,Not useful,3,True,bad rate ↓ with value,True
+CONTACT_FLAGS_COUNT,numeric,0.017316560338454846,Not useful,4,True,bad rate ↑ with value,False
+PREV_AMT_APPLICATION_MEAN,numeric,0.01731330236314487,Not useful,8,True,bad rate ↓ with value,True
+FLOORSMIN_MODE,numeric,0.017154036406796195,Not useful,4,True,bad rate ↓ with value,True
+INST_UNDERPAID_AMT_SUM,numeric,0.01714145817194984,Not useful,3,True,bad rate ↑ with value,True
+FLOORSMIN_MEDI,numeric,0.017075758189505755,Not useful,4,True,bad rate ↓ with value,True
+CC_PAYMENT_MIN_RATIO_MEAN,numeric,0.017024928270739228,Not useful,2,True,bad rate ↓ with value,True
+POS_SK_DPD_MEAN,numeric,0.016963857557439344,Not useful,3,True,bad rate ↑ with value,True
+FLOORSMIN_AVG,numeric,0.016936977096240657,Not useful,4,True,bad rate ↓ with value,True
+BUREAU_ENQUIRIES_TOTAL,numeric,0.016827105422249244,Not useful,5,True,bad rate ↑ with value,True
+AMT_REQ_CREDIT_BUREAU_QRT,numeric,0.01623999631652666,Not useful,3,True,bad rate ↓ with value,True
+BUREAU_BB_MONTHS_SUM,numeric,0.016155238832699093,Not useful,3,True,bad rate ↓ with value,True
+YEARS_BUILD_MEDI,numeric,0.015816342486302808,Not useful,4,True,bad rate ↓ with value,True
+YEARS_BUILD_MODE,numeric,0.015770218912537718,Not useful,4,True,bad rate ↓ with value,True
+YEARS_BUILD_AVG,numeric,0.015692849546985656,Not useful,4,True,bad rate ↓ with value,True
+CC_N_MONTHS,numeric,0.015218218185912345,Not useful,4,True,bad rate ↓ with value,True
+AMT_REQ_CREDIT_BUREAU_MON,numeric,0.015206603912884108,Not useful,3,True,bad rate ↓ with value,True
+LIVINGAPARTMENTS_AVG,numeric,0.015155784631631654,Not useful,5,True,bad rate ↓ with value,True
+LIVINGAPARTMENTS_MEDI,numeric,0.015053034224730647,Not useful,5,True,bad rate ↓ with value,True
+LANDAREA_AVG,numeric,0.014953806470095258,Not useful,5,True,bad rate ↓ with value,True
+LANDAREA_MEDI,numeric,0.014897768730211619,Not useful,4,True,bad rate ↓ with value,True
+AMT_REQ_CREDIT_BUREAU_WEEK,numeric,0.014893305347634021,Not useful,2,True,bad rate ↑ with value,True
+AMT_REQ_CREDIT_BUREAU_HOUR,numeric,0.014893305347634021,Not useful,2,True,bad rate ↑ with value,True
+AMT_REQ_CREDIT_BUREAU_DAY,numeric,0.014893305347634021,Not useful,2,True,bad rate ↑ with value,True
+POS_SK_DPD_MAX,numeric,0.014790246110947133,Not useful,3,True,bad rate ↑ with value,True
+INST_N_INSTALMENTS,numeric,0.014771996029598042,Not useful,6,True,bad rate ↓ with value,True
+PREV_AMT_APPLICATION_MAX,numeric,0.014753528196484421,Not useful,5,True,bad rate ↓ with value,True
+LANDAREA_MODE,numeric,0.01472515104699584,Not useful,4,True,bad rate ↓ with value,True
+NAME_HOUSING_TYPE,categorical,0.01472415819948287,Not useful,2,,,False
+BUREAU_BB_DPD_SHARE_MAX,numeric,0.014674229849263917,Not useful,3,True,bad rate ↑ with value,True
+LIVINGAPARTMENTS_MODE,numeric,0.014546498109347016,Not useful,4,True,bad rate ↓ with value,True
+BUREAU_N_ACCOUNTS,numeric,0.014448301240860535,Not useful,5,True,bad rate ↓ with value,True
+DOCUMENT_COUNT,numeric,0.014255769448191971,Not useful,2,True,bad rate ↑ with value,False
+AMT_ANNUITY,numeric,0.014213373997131299,Not useful,3,True,bad rate ↓ with value,False
+NAME_CONTRACT_TYPE,categorical,0.014204965123951493,Not useful,2,,,False
+PREV_DAYS_SINCE_LAST_DECISION,numeric,0.014078961043203442,Not useful,5,True,bad rate ↑ with value,True
+LIVE_CITY_NOT_WORK_CITY,numeric,0.013667791040191236,Not useful,2,True,bad rate ↑ with value,False
+INST_PAYMENT_RATIO_MEAN,numeric,0.0133757515813906,Not useful,3,True,bad rate ↓ with value,True
+BUREAU_AMT_CREDIT_SUM_OVERDUE_MAX,numeric,0.013359775387590664,Not useful,2,True,bad rate ↑ with value,True
+BUREAU_IS_BAD_DEBT_SUM,numeric,0.013359775387590664,Not useful,2,True,bad rate ↑ with value,True
+BUREAU_IS_MICROLOAN_SUM,numeric,0.013359775387590664,Not useful,2,True,bad rate ↑ with value,True
+BUREAU_CREDIT_DAY_OVERDUE_MAX,numeric,0.013359775387590664,Not useful,2,True,bad rate ↑ with value,True
+BUREAU_CREDIT_DAY_OVERDUE_MEAN,numeric,0.013359775387590664,Not useful,2,True,bad rate ↑ with value,True
+BUREAU_CNT_CREDIT_PROLONG_SUM,numeric,0.013359775387590664,Not useful,2,True,bad rate ↑ with value,True
+BUREAU_AMT_CREDIT_SUM_OVERDUE_SUM,numeric,0.013359775387590664,Not useful,2,True,bad rate ↑ with value,True
+HAS_BUREAU_HISTORY,numeric,0.013359775387590664,Not useful,2,True,bad rate ↓ with value,False
+PREV_AMT_CREDIT_MEAN,numeric,0.013117925878867022,Not useful,7,True,bad rate ↓ with value,True
+DEF_30_CNT_SOCIAL_CIRCLE,numeric,0.013010014558769052,Not useful,2,True,bad rate ↑ with value,False
+COMMONAREA_AVG,numeric,0.012673651546448662,Not useful,6,True,bad rate ↓ with value,True
+DEF_60_CNT_SOCIAL_CIRCLE,numeric,0.012163209942279023,Not useful,2,True,bad rate ↑ with value,False
+COMMONAREA_MEDI,numeric,0.011927687720816543,Not useful,5,True,bad rate ↓ with value,True
+EXT_SOURCE_NAN_COUNT,numeric,0.011898289474125509,Not useful,3,True,bad rate ↑ with value,False
+COMMONAREA_MODE,numeric,0.01187185529706701,Not useful,5,True,bad rate ↓ with value,True
+AMT_INCOME_TOTAL,numeric,0.011627755349627542,Not useful,6,True,bad rate ↓ with value,False
+FONDKAPREMONT_MODE,categorical,0.011332978831287505,Not useful,3,,,False
+PREV_DAYS_LAST_DUE_1ST_VERSION_MAX,numeric,0.011314438793181704,Not useful,4,True,bad rate ↑ with value,True
+INST_N_LATE_30,numeric,0.011208986307238135,Not useful,3,True,bad rate ↑ with value,True
+PREV_N_APPLICATIONS,numeric,0.010708309669800044,Not useful,8,True,bad rate ↑ with value,True
+NONLIVINGAPARTMENTS_AVG,numeric,0.010538932193980683,Not useful,3,True,bad rate ↓ with value,True
+PREV_AMT_CREDIT_SUM,numeric,0.010482751964205221,Not useful,3,True,bad rate ↓ with value,True
+NONLIVINGAPARTMENTS_MODE,numeric,0.010363614067864863,Not useful,2,True,bad rate ↓ with value,True
+NONLIVINGAPARTMENTS_MEDI,numeric,0.010363614067864863,Not useful,2,True,bad rate ↓ with value,True
+POS_N_ACTIVE,numeric,0.010347250881052818,Not useful,4,True,bad rate ↓ with value,True
+FLAG_WORK_PHONE,numeric,0.01006182526421304,Not useful,2,True,bad rate ↑ with value,False
+INST_RECENT12M_PAYMENT_RATIO_MEAN,numeric,0.009489309054550322,Not useful,3,True,bad rate ↓ with value,True
+POS_CNT_INSTALMENT_MEAN,numeric,0.008676145082539994,Not useful,5,True,bad rate ↑ with value,True
+PREV_N_CANCELED,numeric,0.008636905553747387,Not useful,5,True,bad rate ↑ with value,True
+POS_COMPLETED_SHARE,numeric,0.008601231591514519,Not useful,3,True,bad rate ↑ with value,True
+BUREAU_WORST_STATUS_EVER,numeric,0.00846160578088378,Not useful,3,True,bad rate ↑ with value,True
+TOTAL_ANNUITY_INCOME_RATIO,numeric,0.008229441594042703,Not useful,7,True,bad rate ↑ with value,False
+POS_REMAINING_INSTALMENTS_SUM,numeric,0.007921246052448688,Not useful,3,True,bad rate ↓ with value,True
+FLAG_PHONE,numeric,0.007857344498879617,Not useful,2,True,bad rate ↓ with value,False
+POS_REMAINING_INSTALMENTS_MEAN,numeric,0.006623822797940886,Not useful,3,True,bad rate ↑ with value,True
+FLAG_OWN_CAR,categorical,0.006438142205387087,Not useful,2,,,False
+BUREAU_BB_WORST_STATUS_MEAN,numeric,0.006263390234044344,Not useful,3,True,bad rate ↑ with value,True
+PREV_N_STILL_ACTIVE,numeric,0.006176581409359888,Not useful,4,True,bad rate ↑ with value,True
+INST_DAYS_INSTALMENT_MAX,numeric,0.006124954109785127,Not useful,4,True,bad rate ↑ with value,True
+ANNUITY_INCOME_RATIO,numeric,0.005963413033134272,Not useful,4,True,bad rate ↑ with value,False
+CHILDREN_RATIO,numeric,0.005786079755348316,Not useful,3,True,bad rate ↑ with value,False
+CNT_CHILDREN,numeric,0.005638900004235364,Not useful,2,True,bad rate ↑ with value,False
+CC_IS_BELOW_MIN_PAYMENT_SUM,numeric,0.005264567914790395,Not useful,3,True,bad rate ↑ with value,True
+INCOME_PER_PERSON,numeric,0.004967371520135342,Not useful,8,True,bad rate ↓ with value,False
+HAS_PREV_APPLICATION,numeric,0.004882879476321752,Not useful,2,True,bad rate ↑ with value,False
+INST_N_UNDERPAID,numeric,0.004588907859607336,Not useful,2,True,bad rate ↑ with value,True
+INST_UNDERPAID_SHARE,numeric,0.004588907859607336,Not useful,2,True,bad rate ↑ with value,True
+CREDIT_INCOME_RATIO,numeric,0.003715729807458363,Not useful,4,True,bad rate ↓ with value,False
+CNT_FAM_MEMBERS,numeric,0.003221671467055559,Not useful,2,True,bad rate ↑ with value,False
+CC_AMT_CREDIT_LIMIT_ACTUAL_MAX,numeric,0.0028465850697822325,Not useful,3,True,bad rate ↓ with value,True
+CC_AMT_CREDIT_LIMIT_ACTUAL_MEAN,numeric,0.0026648050824386186,Not useful,3,True,bad rate ↓ with value,True
+CC_N_CARDS,numeric,0.0025306434228838264,Not useful,2,True,bad rate ↑ with value,True
+CC_N_DPD_MONTHS,numeric,0.0025306434228838264,Not useful,2,True,bad rate ↓ with value,True
+CC_SK_DPD_DEF_MAX,numeric,0.0025306434228838264,Not useful,2,True,bad rate ↓ with value,True
+CC_IS_BELOW_MIN_PAYMENT_MEAN,numeric,0.0025306434228838264,Not useful,2,True,bad rate ↑ with value,True
+POS_LATE_SHARE,numeric,0.0023189642924856422,Not useful,2,True,bad rate ↑ with value,True
+POS_N_LATE_MONTHS_RECENT12,numeric,0.0023189642924856422,Not useful,2,True,bad rate ↑ with value,True
+OBS_30_CNT_SOCIAL_CIRCLE,numeric,0.0018269183971169048,Not useful,5,True,bad rate ↑ with value,False
+OBS_60_CNT_SOCIAL_CIRCLE,numeric,0.0017411303074832134,Not useful,5,True,bad rate ↑ with value,False
+NAME_TYPE_SUITE,categorical,0.0016237802651033787,Not useful,2,,,False
+BUREAU_BB_UNKNOWN_SHARE_MEAN,numeric,0.000739854582010183,Not useful,3,True,bad rate ↑ with value,True
+REG_REGION_NOT_WORK_REGION,numeric,0.0005035552035322735,Not useful,2,True,bad rate ↑ with value,False
+FLAG_OWN_REALTY,categorical,0.0002586174385070602,Not useful,2,,,False
+BUREAU_BB_DPD_SHARE_MEAN,numeric,1.1031952688446618e-05,Not useful,2,True,bad rate ↑ with value,True
+FLAG_EMAIL,numeric,8.258843918235298e-06,Not useful,2,True,bad rate ↓ with value,False
+FLAG_MOBIL,numeric,0.0,Not useful,1,True,bad rate ↑ with value,False
+FLAG_CONT_MOBILE,numeric,0.0,Not useful,1,True,bad rate ↓ with value,False
+LIVE_REGION_NOT_WORK_REGION,numeric,0.0,Not useful,1,True,bad rate ↑ with value,False
+REG_REGION_NOT_LIVE_REGION,numeric,0.0,Not useful,1,True,bad rate ↑ with value,False

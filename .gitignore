@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# data (raw Kaggle files are licensed; caches are reproducible)
+Dataset/
+data/raw/
+data/processed/
+data/features/
+
+# large / reproducible model artefacts
+models/*.parquet
+models/*.pkl
+models/xgb_model.json
+models/*.csv
+
+.DS_Store
+
+# local tooling
+.claude/

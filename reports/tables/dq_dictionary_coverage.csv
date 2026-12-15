@@ -1,0 +1,9 @@
+table,columns,described_in_dictionary
+application_train,122,122
+application_test,121,121
+bureau,17,17
+bureau_balance,3,3
+previous_application,37,37
+pos_cash,8,8
+installments,8,8
+credit_card,23,23

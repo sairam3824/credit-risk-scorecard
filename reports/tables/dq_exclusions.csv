@@ -1,0 +1,23 @@
+variable,reason
+SK_ID_CURR,Identifier – no predictive meaning
+TARGET,Target variable
+CODE_GENDER,Protected characteristic – fair-lending exclusion
+NAME_FAMILY_STATUS,Marital status – fair-lending exclusion (e.g. ECOA)
+WEEKDAY_APPR_PROCESS_START,Process artefact – no causal credit meaning
+HOUR_APPR_PROCESS_START,Process artefact – no causal credit meaning
+FLAG_MOBIL,Near-constant (100.00% single value)
+FLAG_CONT_MOBILE,Near-constant (99.81% single value)
+FLAG_DOCUMENT_2,Near-constant (100.00% single value)
+FLAG_DOCUMENT_4,Near-constant (99.99% single value)
+FLAG_DOCUMENT_7,Near-constant (99.98% single value)
+FLAG_DOCUMENT_9,Near-constant (99.61% single value)
+FLAG_DOCUMENT_10,Near-constant (100.00% single value)
+FLAG_DOCUMENT_11,Near-constant (99.61% single value)
+FLAG_DOCUMENT_12,Near-constant (100.00% single value)
+FLAG_DOCUMENT_13,Near-constant (99.65% single value)
+FLAG_DOCUMENT_14,Near-constant (99.71% single value)
+FLAG_DOCUMENT_15,Near-constant (99.88% single value)
+FLAG_DOCUMENT_17,Near-constant (99.97% single value)
+FLAG_DOCUMENT_19,Near-constant (99.94% single value)
+FLAG_DOCUMENT_20,Near-constant (99.95% single value)
+FLAG_DOCUMENT_21,Near-constant (99.97% single value)

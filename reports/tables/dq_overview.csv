@@ -1,0 +1,9 @@
+table,rows,columns,memory_mb,numeric_cols,categorical_cols,cells_missing_pct,cols_with_missing,exact_duplicate_rows
+application_train,307511,122,101.2,106,16,24.4,67,0
+application_test,48744,121,16.0,105,16,23.81,64,0
+bureau,1716428,17,103.0,14,3,13.5,7,0
+bureau_balance,27299925,3,273.0,2,1,0.0,0,0
+previous_application,1670214,37,167.0,21,16,17.98,16,0
+pos_cash,10001358,8,300.0,7,1,0.07,2,0
+installments,13605401,8,517.0,8,0,0.01,2,0
+credit_card,3840312,23,337.9,22,1,6.65,9,0

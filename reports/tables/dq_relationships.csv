@@ -1,0 +1,10 @@
+child,child_key,parent,distinct_child_keys,pct_child_keys_in_parent,rows_per_key_mean,pct_train_applicants_covered
+bureau,SK_ID_CURR,application,305811,100.0,5.61,85.69
+bureau_balance,SK_ID_BUREAU,bureau,817395,94.73,33.4,
+previous_application,SK_ID_CURR,application,338857,100.0,4.93,94.65
+pos_cash,SK_ID_PREV,previous_application,936325,96.0,10.68,
+installments,SK_ID_PREV,previous_application,997752,96.11,13.64,
+credit_card,SK_ID_PREV,previous_application,104307,89.1,36.82,
+pos_cash,SK_ID_CURR,application,337252,100.0,29.66,94.12
+installments,SK_ID_CURR,application,339587,100.0,40.06,94.84
+credit_card,SK_ID_CURR,application,103558,100.0,37.08,28.26
